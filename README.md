@@ -1,6 +1,6 @@
 # Album-lab-CH71
 
-
+![Portada del álbum](Portada/Portada_Album_CH71.png)
 1. Yukihiro Takahashi - Drip Dry eyes
 2. Mi banda el Mexicano - Ramito de violetas
 3. Linkin Park - In the end
